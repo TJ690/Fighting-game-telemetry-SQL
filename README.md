@@ -15,7 +15,7 @@ So this project was something to help me better understand the concept of data t
 
 ## Thresholds
 I am not in the industry to know the true numbers but by doing some research I found that keeping the rates around 50% was mostly ideal combined also with my assumptions.
-- **Balanced Win rates:** 48%-55% for non-mirror matches
+- **Balanced Win rates:** 48%-52% for non-mirror matches
 - **Skill Tier Win Rates:** above or below 47%-56% at any specific rank
 - **Comebacks:** 10%-30% of matches won where a player is below 25% of their health
 
@@ -48,3 +48,12 @@ It's what lets Python talk to PostgreSQL. The script makes the matches, and psyc
 Because I wasn't about to type millions of rows by hand. The script does it in minutes, and I can change the odds, like how often Gold players whiff or how hard Rushdown hits, then run it again to see what happens.
 
 # Sample Analytic Queries
+
+# Results
+
+### 1. Did the Rushdown nerf work?
+
+- **Expected:** The goal of the v1.1 nerf was to bring Rushdown's win rate within 48–52% without pushing it below that range.
+- **Found:** I found that the win rate numbers specifically in gold, master, and platinum ranks which were all above the threshold in the previous patch dropped to range within the 48%-52% desired win rate. Even diamond had a 52.9% win rate which neared the top of the threshold itself.
+- **Recommendation:** Keep the current v1.1 damage values for the rushdown character as it keeps their win rate in the desired range.
+- **Limitations:** One of the limitations faced is that I set the damage numbers just to show the effect within the numbers, but I don't have my own game to say this is how the numbers would reflect that win rate and the data is simulated, and players don't change their picks or strategies after the patch. A real game could respond differently.
