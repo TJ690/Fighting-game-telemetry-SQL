@@ -11,4 +11,32 @@ So this project was something to help me better understand the concept of data t
 | What separates Gold from Master? | Whiff rate, combo length, unspent meter | Improve tutorials or training tools |
 | Are comebacks too easy or too rare? | Round wins after falling below 25% health | Tune the comeback mechanic |
 
+## How to set it up
+
+You'll need PostgreSQL, pgAdmin 4 and Python.
+
+1. Create a database in pgAdmin called `fighting_game_telemetry`.
+2. Open the Query Tool and run `fighting_game_telemetry_schema.sql`. This builds the empty tables.
+3. In a terminal, go to the project folder and set up a virtual environment (Mac/Linux):
+   ```
+   python3 -m venv .venv
+   source .venv/bin/activate
+   ```
+4. Install psycopg:
+   ```
+   python -m pip install "psycopg[binary]"
+   ```
+5. Run the script and enter your PostgreSQL password:
+   ```
+   python generate_data.py
+   ```
+
+Heads up: running either file again wipes the old data.
+
+## Why psycopg?
+It's what lets Python talk to PostgreSQL. The script makes the matches, and psycopg sends them to the database. The `[binary]` part installs a ready-built version, so there's less to set up.
+
+## Why use a script for the data?
+Because I wasn't about to type millions of rows by hand. The script does it in minutes, and I can change the odds, like how often Gold players whiff or how hard Rushdown hits, then run it again to see what happens.
+
 # Sample Analytic Queries
