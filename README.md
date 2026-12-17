@@ -57,3 +57,23 @@ Because I wasn't about to type millions of rows by hand. The script does it in m
 - **Found:** I found that the win rate numbers specifically in gold, master, and platinum ranks which were all above the threshold in the previous patch dropped to range within the 48%-52% desired win rate. Even diamond had a 52.9% win rate which neared the top of the threshold itself.
 - **Recommendation:** Keep the current v1.1 damage values for the rushdown character as it keeps their win rate in the desired range.
 - **Limitations:** One of the limitations faced is that I set the damage numbers just to show the effect within the numbers, but I don't have my own game to say this is how the numbers would reflect that win rate and the data is simulated, and players don't change their picks or strategies after the patch. A real game could respond differently.
+
+### 2. Is a character only a problem at some ranks?
+- **Expected:** 
+- **Found:** 
+- **Recommendation:** 
+- **Limitations:** 
+
+### 3. What separates Gold from Master?
+- **Expected:** 
+- **Found:** 
+- **Recommendation:** 
+- **Limitations:** 
+  
+### 4. Are comebacks too easy or too rare?
+- **Expected:** 
+- **Found:** 
+- **Recommendation:** 
+- **Limitations:** 
+  
+
