@@ -11,7 +11,15 @@ So this project was something to help me better understand the concept of data t
 | What separates Gold from Master? | Whiff rate, combo length, unspent meter | Improve tutorials or training tools |
 | Are comebacks too easy or too rare? | Round wins after falling below 25% health | Tune the comeback mechanic |
 
-## How to set it up
+## Why these questions?
+
+## Thresholds
+I am not in the industry to know the true numbers but by doing some research I found that keeping the rates around 50% was mostly ideal combined also with my assumptions.
+**Balanced Win rates:** 48%-55% for non-mirror matches
+**Skill Tier Win Rates:** above or below 47%-56% at any specific rank
+**Comebacks:** 10%-30% of matches won where a player is below 25% of their health
+
+# How to set it up
 
 You'll need PostgreSQL, pgAdmin 4 and Python.
 
